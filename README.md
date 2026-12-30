@@ -1,3 +1,18 @@
+# TechMart 数码商城
+
+**前端项目 · 电商演示**
+
+从浏览数码产品、加入购物车到模拟结算，TechMart 用 HTML、Tailwind CSS 和 JavaScript 展示一条完整的购物路径。
+
+## 从哪里开始
+
+- **看实现**　下载 [my-project.zip](./my-project.zip) 并解压，项目文件集中保存在这个压缩包里。
+- **看设计与配置**　下方原始文档介绍功能、目录和开发环境。文档中的项目路径以解压后的目录为准。
+- **看其他项目**　访问 [ZhouYou 个人网站](https://zhouyouzhiai.github.io/zhouyou/)。
+
+<details>
+<summary>展开原始项目文档</summary>
+
 # TechMart 数码购物商城 - 项目文档
 
 ## 1. 项目概述
@@ -880,3 +895,6 @@ my-project/
 ---
 
 通过本快速开始指南，您应该能够快速设置和开始TechMart项目的开发工作。如果您是第一次接触本项目，建议先熟悉项目结构和代码规范，然后逐步进行功能开发和优化。祝您开发愉快！
+
+
+</details>
